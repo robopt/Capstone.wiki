@@ -102,9 +102,9 @@ Copy and paste the following code into the .conf file:
 					stdout { codec => rubydebug }
 	}
 
-	The configuration above tells Logstash to collect all files with .log extention in /var/log, /var/log/messages and /var/log/syslog.
+The configuration above tells Logstash to collect all files with .log extention in /var/log, /var/log/messages and /var/log/syslog.
 
-	Next, we will create a filter to prevent Elasticsearch to store logs in the message field and simplify the analysis.
+Next, we will create a filter to prevent Elasticsearch to store logs in the message field and simplify the analysis.
 
 		filter {
 						if [type] == "syslog" {
