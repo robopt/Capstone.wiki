@@ -10,4 +10,3 @@ Dark Web Recon is a tool that allows the user to gather requested information on
 * IRC Crawler
 * Parser
 * ELK Stack
-***
